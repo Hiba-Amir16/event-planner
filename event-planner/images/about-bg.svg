@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <rect width="1200" height="400" fill="#fafaf8"/>
+  <defs>
+    <linearGradient id="ag" x1="0" x2="1">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.10" />
+      <stop offset="1" stop-color="#e89bb5" stop-opacity="0.10" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#ag)"/>
+  <g fill="#d4af37" opacity="0.12">
+    <circle cx="100" cy="80" r="60"/>
+    <circle cx="1100" cy="320" r="90"/>
+  </g>
+  <g fill="#e89bb5" opacity="0.08">
+    <rect x="200" y="220" width="220" height="120" rx="12"/>
+    <rect x="760" y="60" width="220" height="120" rx="12"/>
+  </g>
+  <text x="600" y="210" font-family="Segoe UI, Arial" font-size="28" text-anchor="middle" fill="#b88b4a">About Our Event Planning</text>
+</svg>

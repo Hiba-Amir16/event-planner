@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <rect width="1200" height="400" fill="#fafaf8"/>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#e89bb5" stop-opacity="0.12" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <text x="600" y="200" font-size="36" text-anchor="middle" fill="#d4af37" font-family="Segoe UI, Arial">Services</text>
+  <text x="600" y="235" font-size="18" text-anchor="middle" fill="#e89bb5" font-family="Segoe UI, Arial">Click a card below to view sample galleries</text>
+</svg>

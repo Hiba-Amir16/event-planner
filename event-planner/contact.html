@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="images/logo.svg">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">Event Planner</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="contact">
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" onsubmit="return sendMail();">
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <textarea id="message" name="message" placeholder="Event Details"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>📞 0301 --------</p>
+      <p>✉ c.hibaamir16@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Event Planner</p>
+</footer>
+
+</body>
+</script>
+<script>
+// Build mailto link and open user's default mail client with prefilled fields
+function sendMail() {
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const message = document.getElementById('message').value.trim();
+  const to = 'c.hibaamir16@gmail.com';
+  const subject = encodeURIComponent(`Event inquiry from ${name}`);
+  let body = '';
+  if (name) body += `Name: ${name}%0D%0A`;
+  if (email) body += `Email: ${email}%0D%0A%0D%0A`;
+  if (message) body += encodeURIComponent(message);
+  const mailto = `mailto:${to}?subject=${subject}&body=${body}`;
+  window.location.href = mailto;
+  return false; // prevent normal form submission
+}
+</script>
+</body>

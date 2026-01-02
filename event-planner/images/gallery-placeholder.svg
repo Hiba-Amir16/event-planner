@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f6f4f2"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" fill="#fff" stroke="#e6d9b8" stroke-width="6"/>
+  <g transform="translate(80,120)" fill="#d4af37" opacity="0.9">
+    <rect x="0" y="0" width="160" height="120" rx="6"/>
+    <rect x="180" y="0" width="160" height="120" rx="6"/>
+    <rect x="360" y="0" width="160" height="120" rx="6"/>
+  </g>
+  <text x="400" y="460" font-family="Segoe UI, Arial" font-size="18" text-anchor="middle" fill="#b88b4a">Gallery image placeholder</text>
+</svg>

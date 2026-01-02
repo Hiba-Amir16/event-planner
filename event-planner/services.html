@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="images/logo.svg">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">Event Planner</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero services-hero">
+  <div class="hero-inner">
+    <h2>Our Services</h2>
+    <p>Click a card below to view sample galleries</p>
+  </div>
+</section>
+
+<section class="services">
+  <div class="card" onclick="openModal('weddingModal')">
+    <h3>Wedding Planning</h3>
+    <p>Click to view samples →</p>
+  </div>
+  <div class="card" onclick="openModal('birthdayModal')">
+    <h3>Birthday Parties</h3>
+    <p>Click to view samples →</p>
+  </div>
+  <div class="card" onclick="openModal('corporateModal')">
+    <h3>Corporate Events</h3>
+    <p>Click to view samples →</p>
+  </div>
+  <div class="card" onclick="openModal('concertModal')">
+    <h3>Concerts & Festivals</h3>
+    <p>Click to view samples →</p>
+  </div>
+</section>
+
+<!-- MODAL: Wedding Planning -->
+<div id="weddingModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('weddingModal')">&times;</span>
+    <h2>Wedding Planning - Sample Gallery</h2>
+    <div class="modal-images">
+      <img src="images/wed1.jpg" alt="Wedding Sample 1">
+      <img src="images/wed2.jpg" alt="Wedding Sample 2">
+      <img src="images/wed3.jpg" alt="Wedding Sample 3">
+      <img src="images/wed4.jpg" alt="Wedding Sample 4">
+      <img src="images/wed5.jpg" alt="Wedding Sample 5">
+    </div>
+  </div>
+</div>
+
+<!-- MODAL: Birthday Parties -->
+<div id="birthdayModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('birthdayModal')">&times;</span>
+    <h2>Birthday Parties - Sample Gallery</h2>
+    <div class="modal-images">
+      <img src="images/bd1.jpg" alt="Birthday Sample 1">
+      <img src="images/bd2.jpg" alt="Birthday Sample 2">
+      <img src="images/bd3.jpg" alt="Birthday Sample 3">
+      <img src="images/bd4.jpg" alt="Birthday Sample 4">
+      <img src="images/bd5.jpg" alt="Birthday Sample 5">
+    </div>
+  </div>
+</div>
+
+<!-- MODAL: Corporate Events -->
+<div id="corporateModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('corporateModal')">&times;</span>
+    <h2>Corporate Events - Sample Gallery</h2>
+    <div class="modal-images">
+      <img src="images/bs1.jpg" alt="Corporate Sample 1">
+      <img src="images/bs2.jpg" alt="Corporate Sample 2">
+      <img src="images/bs3.jpg" alt="Corporate Sample 3">
+      <img src="images/bs4.jpg" alt="Corporate Sample 4">
+      <img src="images/bs5.jpg" alt="Corporate Sample 5">
+    </div>
+  </div>
+</div>
+
+<!-- MODAL: Concerts & Festivals -->
+<div id="concertModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('concertModal')">&times;</span>
+    <h2>Concerts & Festivals - Sample Gallery</h2>
+    <div class="modal-images">
+      <img src="images/c1.jpg" alt="Concert Sample 1">
+      <img src="images/c2.jpg" alt="Concert Sample 2">
+      <img src="images/c3.jpg" alt="Concert Sample 3">
+      <img src="images/c4.jpg" alt="Concert Sample 4">
+      <img src="images/c5.jpg" alt="Concert Sample 5">
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>📞 0301 --------- | ✉ c.hibaamir16@gmail.com</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+function openModal(modalId) {
+  document.getElementById(modalId).style.display = "block";
+}
+
+function closeModal(modalId) {
+  document.getElementById(modalId).style.display = "none";
+}
+
+window.onclick = function(event) {
+  if (event.target.classList.contains('modal')) {
+    event.target.style.display = "none";
+  }
+}
+</script>
+</body>
+</html>
